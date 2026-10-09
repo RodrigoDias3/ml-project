@@ -1,0 +1,16 @@
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### Files Not To Change ###
+docs/
+data/raw/
+
+### VS Code ###
+.vscode/
+
+### Obsidian Vault ###
+.obsidian/
+*.DS_Store
