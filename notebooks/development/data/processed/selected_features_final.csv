@@ -1,0 +1,49 @@
+feature
+payment_type_Maybe Tomorrow Payment 7
+salesperson_VLOOKUP Master 4
+salesperson_VLOOKUP Master 9
+commercial_zone_Decorative Dashboard Zone 4
+transport_method_Maybe Tomorrow Delivery 53
+transport_method_Maybe Tomorrow Delivery 68
+transport_method_Maybe Tomorrow Delivery 71
+transport_method_Maybe Tomorrow Delivery 72
+warehouse_Final Excel Warehouse 1
+document_series_Ctrl Z Series 2
+document_series_Ctrl Z Series 3
+country_or_region_Country CT10: Land of The Final Version
+commercial_region_Region RG17: We Will See Later
+commercial_region_Region RG18: We Will See Later
+island_Island IS1: The Pivot Archipelago
+island_Island IS7: The Pivot Archipelago
+customer_since_year_2015
+customer_since_year_2018
+customer_since_year_2021
+customer_since_year_2022
+Total Liquido
+Total Imp_
+Total Portes
+Total Desc_ Global
+Total Desc_ Linha
+N_ Detalhes
+days_since_previous_purchase
+customer_tenure_days
+prior_purchase_count
+prior_mean_purchase_value
+prior_std_purchase_value
+prior_min_purchase_value
+prior_max_purchase_value
+prior_mean_gap_days
+prior_std_gap_days
+purchase_count_30d
+spend_30d
+purchase_count_90d
+purchase_count_180d
+purchase_count_365d
+spend_365d
+random_noise
+is_first_purchase
+days_since_previous_purchase_structural_missing
+prior_mean_purchase_value_structural_missing
+prior_min_purchase_value_structural_missing
+purchase_rhythm_ratio
+recent_annual_share

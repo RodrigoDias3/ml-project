@@ -1,0 +1,1268 @@
+method,fold,feature
+Variance only,1,payment_type_Maybe Tomorrow Payment 10
+Variance only,1,payment_type_Maybe Tomorrow Payment 12
+Variance only,1,payment_type_Maybe Tomorrow Payment 7
+Variance only,1,payment_type_Maybe Tomorrow Payment 8
+Variance only,1,payment_type_Maybe Tomorrow Payment 9
+Variance only,1,payment_type_Missing
+Variance only,1,salesperson_Missing
+Variance only,1,salesperson_VLOOKUP Master 1
+Variance only,1,salesperson_VLOOKUP Master 2
+Variance only,1,salesperson_VLOOKUP Master 3
+Variance only,1,salesperson_VLOOKUP Master 4
+Variance only,1,salesperson_VLOOKUP Master 7
+Variance only,1,salesperson_VLOOKUP Master 8
+Variance only,1,commercial_zone_Decorative Dashboard Zone 3
+Variance only,1,commercial_zone_Decorative Dashboard Zone 4
+Variance only,1,transport_method_Maybe Tomorrow Delivery 1
+Variance only,1,transport_method_Maybe Tomorrow Delivery 10
+Variance only,1,transport_method_Maybe Tomorrow Delivery 11
+Variance only,1,transport_method_Maybe Tomorrow Delivery 12
+Variance only,1,transport_method_Maybe Tomorrow Delivery 13
+Variance only,1,transport_method_Maybe Tomorrow Delivery 15
+Variance only,1,transport_method_Maybe Tomorrow Delivery 16
+Variance only,1,transport_method_Maybe Tomorrow Delivery 17
+Variance only,1,transport_method_Maybe Tomorrow Delivery 18
+Variance only,1,transport_method_Maybe Tomorrow Delivery 2
+Variance only,1,transport_method_Maybe Tomorrow Delivery 22
+Variance only,1,transport_method_Maybe Tomorrow Delivery 23
+Variance only,1,transport_method_Maybe Tomorrow Delivery 24
+Variance only,1,transport_method_Maybe Tomorrow Delivery 27
+Variance only,1,transport_method_Maybe Tomorrow Delivery 28
+Variance only,1,transport_method_Maybe Tomorrow Delivery 3
+Variance only,1,transport_method_Maybe Tomorrow Delivery 30
+Variance only,1,transport_method_Maybe Tomorrow Delivery 32
+Variance only,1,transport_method_Maybe Tomorrow Delivery 35
+Variance only,1,transport_method_Maybe Tomorrow Delivery 36
+Variance only,1,transport_method_Maybe Tomorrow Delivery 39
+Variance only,1,transport_method_Maybe Tomorrow Delivery 40
+Variance only,1,transport_method_Maybe Tomorrow Delivery 41
+Variance only,1,transport_method_Maybe Tomorrow Delivery 42
+Variance only,1,transport_method_Maybe Tomorrow Delivery 46
+Variance only,1,transport_method_Maybe Tomorrow Delivery 47
+Variance only,1,transport_method_Maybe Tomorrow Delivery 48
+Variance only,1,transport_method_Maybe Tomorrow Delivery 49
+Variance only,1,transport_method_Maybe Tomorrow Delivery 50
+Variance only,1,transport_method_Maybe Tomorrow Delivery 51
+Variance only,1,transport_method_Maybe Tomorrow Delivery 52
+Variance only,1,transport_method_Maybe Tomorrow Delivery 53
+Variance only,1,transport_method_Maybe Tomorrow Delivery 55
+Variance only,1,transport_method_Maybe Tomorrow Delivery 57
+Variance only,1,transport_method_Maybe Tomorrow Delivery 58
+Variance only,1,transport_method_Maybe Tomorrow Delivery 59
+Variance only,1,transport_method_Maybe Tomorrow Delivery 6
+Variance only,1,transport_method_Maybe Tomorrow Delivery 60
+Variance only,1,transport_method_Maybe Tomorrow Delivery 62
+Variance only,1,transport_method_Maybe Tomorrow Delivery 63
+Variance only,1,transport_method_Maybe Tomorrow Delivery 64
+Variance only,1,transport_method_Maybe Tomorrow Delivery 66
+Variance only,1,transport_method_Maybe Tomorrow Delivery 67
+Variance only,1,transport_method_Maybe Tomorrow Delivery 68
+Variance only,1,transport_method_Maybe Tomorrow Delivery 7
+Variance only,1,transport_method_Maybe Tomorrow Delivery 71
+Variance only,1,transport_method_Maybe Tomorrow Delivery 72
+Variance only,1,transport_method_Maybe Tomorrow Delivery 73
+Variance only,1,transport_method_Maybe Tomorrow Delivery 74
+Variance only,1,transport_method_Maybe Tomorrow Delivery 76
+Variance only,1,transport_method_Maybe Tomorrow Delivery 77
+Variance only,1,transport_method_Maybe Tomorrow Delivery 78
+Variance only,1,transport_method_Maybe Tomorrow Delivery 79
+Variance only,1,transport_method_Maybe Tomorrow Delivery 80
+Variance only,1,transport_method_Maybe Tomorrow Delivery 82
+Variance only,1,transport_method_Maybe Tomorrow Delivery 9
+Variance only,1,transport_method_Missing
+Variance only,1,warehouse_Final Excel Warehouse 1
+Variance only,1,warehouse_Final Excel Warehouse 3
+Variance only,1,warehouse_Missing
+Variance only,1,document_series_Ctrl Z Series 1
+Variance only,1,document_series_Ctrl Z Series 3
+Variance only,1,country_or_region_Country CT10: Land of The Final Version
+Variance only,1,country_or_region_Country CT5: Land of The Final Version
+Variance only,1,country_or_region_Country CT7: Land of The Final Version
+Variance only,1,commercial_region_Missing
+Variance only,1,commercial_region_Region RG17: We Will See Later
+Variance only,1,commercial_region_Region RG18: We Will See Later
+Variance only,1,commercial_region_Region RG19: We Will See Later
+Variance only,1,commercial_region_Region RG20: We Will See Later
+Variance only,1,commercial_region_Region RG21: We Will See Later
+Variance only,1,commercial_region_Region RG22: We Will See Later
+Variance only,1,commercial_region_Region RG23: We Will See Later
+Variance only,1,commercial_region_Region RG24: We Will See Later
+Variance only,1,commercial_region_Region RG25: We Will See Later
+Variance only,1,commercial_region_Region RG26: We Will See Later
+Variance only,1,commercial_region_Region RG27: We Will See Later
+Variance only,1,commercial_region_Region RG28: We Will See Later
+Variance only,1,commercial_region_Region RG29: We Will See Later
+Variance only,1,commercial_region_Region RG30: We Will See Later
+Variance only,1,commercial_region_Region RG31: We Will See Later
+Variance only,1,commercial_region_Region RG32: We Will See Later
+Variance only,1,commercial_region_Region RG33: We Will See Later
+Variance only,1,commercial_region_Region RG34: We Will See Later
+Variance only,1,commercial_region_Region RG35: We Will See Later
+Variance only,1,commercial_region_Region RG36: We Will See Later
+Variance only,1,commercial_region_Region RG5: We Will See Later
+Variance only,1,commercial_region_Region RG9: We Will See Later
+Variance only,1,island_Island IS1: The Pivot Archipelago
+Variance only,1,island_Island IS2: The Pivot Archipelago
+Variance only,1,island_Island IS3: The Pivot Archipelago
+Variance only,1,island_Island IS4: The Pivot Archipelago
+Variance only,1,island_Island IS5: The Pivot Archipelago
+Variance only,1,island_Island IS6: The Pivot Archipelago
+Variance only,1,island_Island IS7: The Pivot Archipelago
+Variance only,1,island_Island IS8: The Pivot Archipelago
+Variance only,1,island_Island IS9: The Pivot Archipelago
+Variance only,1,island_Missing
+Variance only,1,customer_since_year_2015
+Variance only,1,customer_since_year_2016
+Variance only,1,customer_since_year_2017
+Variance only,1,customer_since_year_2018
+Variance only,1,customer_since_year_2019
+Variance only,1,Total a Pagar
+Variance only,1,Total Bruto
+Variance only,1,Total Liquido
+Variance only,1,Total Imp_
+Variance only,1,Total Portes
+Variance only,1,Total Desc_ Global
+Variance only,1,Total Desc_ Linha
+Variance only,1,Custo
+Variance only,1,N_ Detalhes
+Variance only,1,invoice_count_current_purchase
+Variance only,1,days_since_previous_purchase
+Variance only,1,customer_tenure_days
+Variance only,1,prior_purchase_count
+Variance only,1,prior_total_spend
+Variance only,1,prior_mean_purchase_value
+Variance only,1,prior_std_purchase_value
+Variance only,1,prior_min_purchase_value
+Variance only,1,prior_max_purchase_value
+Variance only,1,prior_mean_gap_days
+Variance only,1,prior_std_gap_days
+Variance only,1,purchase_count_30d
+Variance only,1,spend_30d
+Variance only,1,purchase_count_90d
+Variance only,1,spend_90d
+Variance only,1,purchase_count_180d
+Variance only,1,spend_180d
+Variance only,1,purchase_count_365d
+Variance only,1,spend_365d
+Variance only,1,random_noise
+Variance only,1,days_since_previous_purchase_invalid_negative_flag
+Variance only,1,prior_mean_gap_days_invalid_negative_flag
+Variance only,1,prior_mean_purchase_value_billion_flag
+Variance only,1,prior_mean_purchase_value_negative_financial_flag
+Variance only,1,spend_365d_billion_flag
+Variance only,1,spend_365d_negative_financial_flag
+Variance only,1,prior_mean_purchase_value_inconsistent_flag
+Variance only,1,prior_mean_purchase_value_reconstructed_flag
+Variance only,1,spend_365d_inconsistent_flag
+Variance only,1,spend_365d_reconstructed_flag
+Variance only,1,is_first_purchase
+Variance only,1,days_since_previous_purchase_structural_missing
+Variance only,1,prior_mean_purchase_value_structural_missing
+Variance only,1,prior_min_purchase_value_structural_missing
+Variance only,1,prior_max_purchase_value_structural_missing
+Variance only,1,prior_std_purchase_value_structural_missing
+Variance only,1,prior_mean_gap_days_structural_missing
+Variance only,1,prior_std_gap_days_structural_missing
+Variance only,1,spend_365d_no_purchases_flag
+Variance only,1,days_since_previous_purchase_missing_unavailable
+Variance only,1,prior_mean_gap_days_missing_unavailable
+Variance only,1,spend_365d_missing_unavailable
+Variance only,1,purchase_rhythm_ratio
+Variance only,1,recent_annual_share
+ANOVA,1,payment_type_Maybe Tomorrow Payment 7
+ANOVA,1,payment_type_Maybe Tomorrow Payment 9
+ANOVA,1,salesperson_VLOOKUP Master 1
+ANOVA,1,salesperson_VLOOKUP Master 4
+ANOVA,1,transport_method_Maybe Tomorrow Delivery 11
+ANOVA,1,transport_method_Maybe Tomorrow Delivery 35
+ANOVA,1,transport_method_Maybe Tomorrow Delivery 39
+ANOVA,1,transport_method_Maybe Tomorrow Delivery 53
+ANOVA,1,transport_method_Maybe Tomorrow Delivery 68
+ANOVA,1,transport_method_Maybe Tomorrow Delivery 72
+ANOVA,1,transport_method_Maybe Tomorrow Delivery 73
+ANOVA,1,commercial_region_Region RG17: We Will See Later
+ANOVA,1,commercial_region_Region RG23: We Will See Later
+ANOVA,1,commercial_region_Region RG24: We Will See Later
+ANOVA,1,commercial_region_Region RG28: We Will See Later
+ANOVA,1,island_Island IS1: The Pivot Archipelago
+ANOVA,1,island_Island IS2: The Pivot Archipelago
+ANOVA,1,island_Missing
+ANOVA,1,customer_since_year_2018
+ANOVA,1,Total a Pagar
+ANOVA,1,Total Bruto
+ANOVA,1,Total Liquido
+ANOVA,1,Total Imp_
+ANOVA,1,Total Desc_ Linha
+ANOVA,1,days_since_previous_purchase
+ANOVA,1,customer_tenure_days
+ANOVA,1,prior_purchase_count
+ANOVA,1,prior_total_spend
+ANOVA,1,prior_mean_purchase_value
+ANOVA,1,prior_std_purchase_value
+ANOVA,1,prior_max_purchase_value
+ANOVA,1,prior_mean_gap_days
+ANOVA,1,prior_std_gap_days
+ANOVA,1,purchase_count_30d
+ANOVA,1,spend_30d
+ANOVA,1,purchase_count_90d
+ANOVA,1,spend_90d
+ANOVA,1,purchase_count_180d
+ANOVA,1,spend_180d
+ANOVA,1,purchase_count_365d
+ANOVA,1,spend_365d
+ANOVA,1,is_first_purchase
+ANOVA,1,days_since_previous_purchase_structural_missing
+ANOVA,1,prior_mean_purchase_value_structural_missing
+ANOVA,1,prior_min_purchase_value_structural_missing
+ANOVA,1,prior_max_purchase_value_structural_missing
+ANOVA,1,prior_std_purchase_value_structural_missing
+ANOVA,1,prior_mean_gap_days_structural_missing
+ANOVA,1,prior_std_gap_days_structural_missing
+ANOVA,1,recent_annual_share
+Mutual Information,1,payment_type_Maybe Tomorrow Payment 7
+Mutual Information,1,payment_type_Maybe Tomorrow Payment 9
+Mutual Information,1,salesperson_VLOOKUP Master 1
+Mutual Information,1,salesperson_VLOOKUP Master 4
+Mutual Information,1,transport_method_Maybe Tomorrow Delivery 11
+Mutual Information,1,transport_method_Maybe Tomorrow Delivery 35
+Mutual Information,1,transport_method_Maybe Tomorrow Delivery 53
+Mutual Information,1,transport_method_Maybe Tomorrow Delivery 68
+Mutual Information,1,commercial_region_Region RG17: We Will See Later
+Mutual Information,1,commercial_region_Region RG23: We Will See Later
+Mutual Information,1,commercial_region_Region RG24: We Will See Later
+Mutual Information,1,commercial_region_Region RG28: We Will See Later
+Mutual Information,1,island_Island IS1: The Pivot Archipelago
+Mutual Information,1,island_Island IS2: The Pivot Archipelago
+Mutual Information,1,island_Missing
+Mutual Information,1,customer_since_year_2018
+Mutual Information,1,Total a Pagar
+Mutual Information,1,Total Bruto
+Mutual Information,1,Total Liquido
+Mutual Information,1,Total Imp_
+Mutual Information,1,Total Desc_ Linha
+Mutual Information,1,N_ Detalhes
+Mutual Information,1,days_since_previous_purchase
+Mutual Information,1,customer_tenure_days
+Mutual Information,1,prior_purchase_count
+Mutual Information,1,prior_total_spend
+Mutual Information,1,prior_mean_purchase_value
+Mutual Information,1,prior_std_purchase_value
+Mutual Information,1,prior_min_purchase_value
+Mutual Information,1,prior_max_purchase_value
+Mutual Information,1,prior_mean_gap_days
+Mutual Information,1,prior_std_gap_days
+Mutual Information,1,purchase_count_30d
+Mutual Information,1,spend_30d
+Mutual Information,1,purchase_count_90d
+Mutual Information,1,spend_90d
+Mutual Information,1,purchase_count_180d
+Mutual Information,1,spend_180d
+Mutual Information,1,purchase_count_365d
+Mutual Information,1,spend_365d
+Mutual Information,1,is_first_purchase
+Mutual Information,1,days_since_previous_purchase_structural_missing
+Mutual Information,1,prior_mean_purchase_value_structural_missing
+Mutual Information,1,prior_min_purchase_value_structural_missing
+Mutual Information,1,prior_max_purchase_value_structural_missing
+Mutual Information,1,prior_std_purchase_value_structural_missing
+Mutual Information,1,prior_mean_gap_days_structural_missing
+Mutual Information,1,prior_std_gap_days_structural_missing
+Mutual Information,1,purchase_rhythm_ratio
+Mutual Information,1,recent_annual_share
+RFE,1,payment_type_Maybe Tomorrow Payment 8
+RFE,1,payment_type_Maybe Tomorrow Payment 9
+RFE,1,salesperson_VLOOKUP Master 8
+RFE,1,transport_method_Maybe Tomorrow Delivery 11
+RFE,1,transport_method_Maybe Tomorrow Delivery 16
+RFE,1,transport_method_Maybe Tomorrow Delivery 18
+RFE,1,transport_method_Maybe Tomorrow Delivery 2
+RFE,1,transport_method_Maybe Tomorrow Delivery 22
+RFE,1,transport_method_Maybe Tomorrow Delivery 23
+RFE,1,transport_method_Maybe Tomorrow Delivery 24
+RFE,1,transport_method_Maybe Tomorrow Delivery 28
+RFE,1,transport_method_Maybe Tomorrow Delivery 3
+RFE,1,transport_method_Maybe Tomorrow Delivery 30
+RFE,1,transport_method_Maybe Tomorrow Delivery 35
+RFE,1,transport_method_Maybe Tomorrow Delivery 39
+RFE,1,transport_method_Maybe Tomorrow Delivery 48
+RFE,1,transport_method_Maybe Tomorrow Delivery 50
+RFE,1,transport_method_Maybe Tomorrow Delivery 51
+RFE,1,transport_method_Maybe Tomorrow Delivery 53
+RFE,1,transport_method_Maybe Tomorrow Delivery 62
+RFE,1,transport_method_Maybe Tomorrow Delivery 64
+RFE,1,transport_method_Maybe Tomorrow Delivery 66
+RFE,1,transport_method_Maybe Tomorrow Delivery 67
+RFE,1,transport_method_Maybe Tomorrow Delivery 68
+RFE,1,transport_method_Maybe Tomorrow Delivery 7
+RFE,1,transport_method_Maybe Tomorrow Delivery 71
+RFE,1,transport_method_Maybe Tomorrow Delivery 76
+RFE,1,transport_method_Maybe Tomorrow Delivery 80
+RFE,1,transport_method_Maybe Tomorrow Delivery 82
+RFE,1,transport_method_Maybe Tomorrow Delivery 9
+RFE,1,warehouse_Final Excel Warehouse 3
+RFE,1,commercial_region_Region RG19: We Will See Later
+RFE,1,commercial_region_Region RG24: We Will See Later
+RFE,1,commercial_region_Region RG34: We Will See Later
+RFE,1,commercial_region_Region RG35: We Will See Later
+RFE,1,commercial_region_Region RG36: We Will See Later
+RFE,1,commercial_region_Region RG9: We Will See Later
+RFE,1,customer_since_year_2018
+RFE,1,Total Liquido
+RFE,1,Total Imp_
+RFE,1,customer_tenure_days
+RFE,1,prior_purchase_count
+RFE,1,purchase_count_90d
+RFE,1,purchase_count_180d
+RFE,1,purchase_count_365d
+RFE,1,days_since_previous_purchase_invalid_negative_flag
+RFE,1,prior_mean_gap_days_invalid_negative_flag
+RFE,1,spend_365d_billion_flag
+RFE,1,prior_mean_purchase_value_inconsistent_flag
+RFE,1,spend_365d_inconsistent_flag
+L1,1,salesperson_VLOOKUP Master 4
+L1,1,transport_method_Maybe Tomorrow Delivery 53
+L1,1,transport_method_Maybe Tomorrow Delivery 72
+L1,1,document_series_Ctrl Z Series 3
+L1,1,commercial_region_Region RG17: We Will See Later
+L1,1,island_Island IS1: The Pivot Archipelago
+L1,1,island_Missing
+L1,1,customer_since_year_2015
+L1,1,Total Liquido
+L1,1,Total Imp_
+L1,1,Total Portes
+L1,1,Total Desc_ Global
+L1,1,Total Desc_ Linha
+L1,1,N_ Detalhes
+L1,1,days_since_previous_purchase
+L1,1,customer_tenure_days
+L1,1,prior_mean_purchase_value
+L1,1,prior_max_purchase_value
+L1,1,prior_mean_gap_days
+L1,1,prior_std_gap_days
+L1,1,purchase_count_30d
+L1,1,spend_30d
+L1,1,purchase_count_90d
+L1,1,spend_90d
+L1,1,purchase_count_365d
+L1,1,spend_365d
+L1,1,is_first_purchase
+L1,1,days_since_previous_purchase_structural_missing
+L1,1,prior_mean_purchase_value_structural_missing
+L1,1,prior_min_purchase_value_structural_missing
+L1,1,prior_max_purchase_value_structural_missing
+L1,1,purchase_rhythm_ratio
+L1,1,recent_annual_share
+Tree importance,1,payment_type_Maybe Tomorrow Payment 12
+Tree importance,1,payment_type_Maybe Tomorrow Payment 7
+Tree importance,1,payment_type_Maybe Tomorrow Payment 9
+Tree importance,1,salesperson_VLOOKUP Master 1
+Tree importance,1,salesperson_VLOOKUP Master 2
+Tree importance,1,salesperson_VLOOKUP Master 4
+Tree importance,1,transport_method_Maybe Tomorrow Delivery 47
+Tree importance,1,transport_method_Maybe Tomorrow Delivery 72
+Tree importance,1,transport_method_Maybe Tomorrow Delivery 78
+Tree importance,1,document_series_Ctrl Z Series 1
+Tree importance,1,document_series_Ctrl Z Series 3
+Tree importance,1,commercial_region_Region RG17: We Will See Later
+Tree importance,1,commercial_region_Region RG23: We Will See Later
+Tree importance,1,island_Missing
+Tree importance,1,customer_since_year_2015
+Tree importance,1,customer_since_year_2017
+Tree importance,1,Total a Pagar
+Tree importance,1,Total Bruto
+Tree importance,1,Total Liquido
+Tree importance,1,Total Imp_
+Tree importance,1,Total Portes
+Tree importance,1,Total Desc_ Linha
+Tree importance,1,Custo
+Tree importance,1,N_ Detalhes
+Tree importance,1,days_since_previous_purchase
+Tree importance,1,customer_tenure_days
+Tree importance,1,prior_purchase_count
+Tree importance,1,prior_total_spend
+Tree importance,1,prior_mean_purchase_value
+Tree importance,1,prior_std_purchase_value
+Tree importance,1,prior_min_purchase_value
+Tree importance,1,prior_max_purchase_value
+Tree importance,1,prior_mean_gap_days
+Tree importance,1,prior_std_gap_days
+Tree importance,1,purchase_count_30d
+Tree importance,1,spend_30d
+Tree importance,1,purchase_count_90d
+Tree importance,1,spend_90d
+Tree importance,1,purchase_count_180d
+Tree importance,1,spend_180d
+Tree importance,1,purchase_count_365d
+Tree importance,1,spend_365d
+Tree importance,1,random_noise
+Tree importance,1,days_since_previous_purchase_structural_missing
+Tree importance,1,prior_max_purchase_value_structural_missing
+Tree importance,1,prior_std_purchase_value_structural_missing
+Tree importance,1,prior_mean_gap_days_structural_missing
+Tree importance,1,prior_std_gap_days_structural_missing
+Tree importance,1,purchase_rhythm_ratio
+Tree importance,1,recent_annual_share
+Variance only,2,payment_type_Maybe Tomorrow Payment 10
+Variance only,2,payment_type_Maybe Tomorrow Payment 12
+Variance only,2,payment_type_Maybe Tomorrow Payment 7
+Variance only,2,payment_type_Maybe Tomorrow Payment 8
+Variance only,2,payment_type_Maybe Tomorrow Payment 9
+Variance only,2,payment_type_Missing
+Variance only,2,salesperson_Missing
+Variance only,2,salesperson_VLOOKUP Master 1
+Variance only,2,salesperson_VLOOKUP Master 2
+Variance only,2,salesperson_VLOOKUP Master 3
+Variance only,2,salesperson_VLOOKUP Master 4
+Variance only,2,salesperson_VLOOKUP Master 7
+Variance only,2,salesperson_VLOOKUP Master 8
+Variance only,2,commercial_zone_Decorative Dashboard Zone 2
+Variance only,2,commercial_zone_Decorative Dashboard Zone 3
+Variance only,2,commercial_zone_Decorative Dashboard Zone 4
+Variance only,2,transport_method_Maybe Tomorrow Delivery 1
+Variance only,2,transport_method_Maybe Tomorrow Delivery 10
+Variance only,2,transport_method_Maybe Tomorrow Delivery 11
+Variance only,2,transport_method_Maybe Tomorrow Delivery 12
+Variance only,2,transport_method_Maybe Tomorrow Delivery 13
+Variance only,2,transport_method_Maybe Tomorrow Delivery 14
+Variance only,2,transport_method_Maybe Tomorrow Delivery 15
+Variance only,2,transport_method_Maybe Tomorrow Delivery 16
+Variance only,2,transport_method_Maybe Tomorrow Delivery 17
+Variance only,2,transport_method_Maybe Tomorrow Delivery 18
+Variance only,2,transport_method_Maybe Tomorrow Delivery 19
+Variance only,2,transport_method_Maybe Tomorrow Delivery 2
+Variance only,2,transport_method_Maybe Tomorrow Delivery 21
+Variance only,2,transport_method_Maybe Tomorrow Delivery 22
+Variance only,2,transport_method_Maybe Tomorrow Delivery 23
+Variance only,2,transport_method_Maybe Tomorrow Delivery 24
+Variance only,2,transport_method_Maybe Tomorrow Delivery 27
+Variance only,2,transport_method_Maybe Tomorrow Delivery 28
+Variance only,2,transport_method_Maybe Tomorrow Delivery 29
+Variance only,2,transport_method_Maybe Tomorrow Delivery 3
+Variance only,2,transport_method_Maybe Tomorrow Delivery 30
+Variance only,2,transport_method_Maybe Tomorrow Delivery 31
+Variance only,2,transport_method_Maybe Tomorrow Delivery 32
+Variance only,2,transport_method_Maybe Tomorrow Delivery 35
+Variance only,2,transport_method_Maybe Tomorrow Delivery 36
+Variance only,2,transport_method_Maybe Tomorrow Delivery 39
+Variance only,2,transport_method_Maybe Tomorrow Delivery 40
+Variance only,2,transport_method_Maybe Tomorrow Delivery 41
+Variance only,2,transport_method_Maybe Tomorrow Delivery 42
+Variance only,2,transport_method_Maybe Tomorrow Delivery 46
+Variance only,2,transport_method_Maybe Tomorrow Delivery 47
+Variance only,2,transport_method_Maybe Tomorrow Delivery 48
+Variance only,2,transport_method_Maybe Tomorrow Delivery 49
+Variance only,2,transport_method_Maybe Tomorrow Delivery 50
+Variance only,2,transport_method_Maybe Tomorrow Delivery 51
+Variance only,2,transport_method_Maybe Tomorrow Delivery 52
+Variance only,2,transport_method_Maybe Tomorrow Delivery 53
+Variance only,2,transport_method_Maybe Tomorrow Delivery 55
+Variance only,2,transport_method_Maybe Tomorrow Delivery 57
+Variance only,2,transport_method_Maybe Tomorrow Delivery 58
+Variance only,2,transport_method_Maybe Tomorrow Delivery 59
+Variance only,2,transport_method_Maybe Tomorrow Delivery 6
+Variance only,2,transport_method_Maybe Tomorrow Delivery 60
+Variance only,2,transport_method_Maybe Tomorrow Delivery 62
+Variance only,2,transport_method_Maybe Tomorrow Delivery 63
+Variance only,2,transport_method_Maybe Tomorrow Delivery 64
+Variance only,2,transport_method_Maybe Tomorrow Delivery 66
+Variance only,2,transport_method_Maybe Tomorrow Delivery 67
+Variance only,2,transport_method_Maybe Tomorrow Delivery 68
+Variance only,2,transport_method_Maybe Tomorrow Delivery 7
+Variance only,2,transport_method_Maybe Tomorrow Delivery 71
+Variance only,2,transport_method_Maybe Tomorrow Delivery 72
+Variance only,2,transport_method_Maybe Tomorrow Delivery 73
+Variance only,2,transport_method_Maybe Tomorrow Delivery 74
+Variance only,2,transport_method_Maybe Tomorrow Delivery 76
+Variance only,2,transport_method_Maybe Tomorrow Delivery 77
+Variance only,2,transport_method_Maybe Tomorrow Delivery 78
+Variance only,2,transport_method_Maybe Tomorrow Delivery 79
+Variance only,2,transport_method_Maybe Tomorrow Delivery 80
+Variance only,2,transport_method_Maybe Tomorrow Delivery 82
+Variance only,2,transport_method_Maybe Tomorrow Delivery 83
+Variance only,2,transport_method_Maybe Tomorrow Delivery 9
+Variance only,2,transport_method_Missing
+Variance only,2,warehouse_Final Excel Warehouse 1
+Variance only,2,warehouse_Final Excel Warehouse 3
+Variance only,2,warehouse_Missing
+Variance only,2,document_series_Ctrl Z Series 1
+Variance only,2,document_series_Ctrl Z Series 3
+Variance only,2,country_or_region_Country CT10: Land of The Final Version
+Variance only,2,country_or_region_Country CT5: Land of The Final Version
+Variance only,2,country_or_region_Country CT6: Land of The Final Version
+Variance only,2,country_or_region_Country CT7: Land of The Final Version
+Variance only,2,commercial_region_Missing
+Variance only,2,commercial_region_Region RG11: We Will See Later
+Variance only,2,commercial_region_Region RG12: We Will See Later
+Variance only,2,commercial_region_Region RG16: We Will See Later
+Variance only,2,commercial_region_Region RG17: We Will See Later
+Variance only,2,commercial_region_Region RG18: We Will See Later
+Variance only,2,commercial_region_Region RG19: We Will See Later
+Variance only,2,commercial_region_Region RG20: We Will See Later
+Variance only,2,commercial_region_Region RG21: We Will See Later
+Variance only,2,commercial_region_Region RG22: We Will See Later
+Variance only,2,commercial_region_Region RG23: We Will See Later
+Variance only,2,commercial_region_Region RG24: We Will See Later
+Variance only,2,commercial_region_Region RG25: We Will See Later
+Variance only,2,commercial_region_Region RG26: We Will See Later
+Variance only,2,commercial_region_Region RG27: We Will See Later
+Variance only,2,commercial_region_Region RG28: We Will See Later
+Variance only,2,commercial_region_Region RG29: We Will See Later
+Variance only,2,commercial_region_Region RG30: We Will See Later
+Variance only,2,commercial_region_Region RG31: We Will See Later
+Variance only,2,commercial_region_Region RG32: We Will See Later
+Variance only,2,commercial_region_Region RG33: We Will See Later
+Variance only,2,commercial_region_Region RG34: We Will See Later
+Variance only,2,commercial_region_Region RG35: We Will See Later
+Variance only,2,commercial_region_Region RG36: We Will See Later
+Variance only,2,commercial_region_Region RG3: We Will See Later
+Variance only,2,commercial_region_Region RG5: We Will See Later
+Variance only,2,commercial_region_Region RG9: We Will See Later
+Variance only,2,island_Island IS10: The Pivot Archipelago
+Variance only,2,island_Island IS1: The Pivot Archipelago
+Variance only,2,island_Island IS2: The Pivot Archipelago
+Variance only,2,island_Island IS3: The Pivot Archipelago
+Variance only,2,island_Island IS4: The Pivot Archipelago
+Variance only,2,island_Island IS5: The Pivot Archipelago
+Variance only,2,island_Island IS6: The Pivot Archipelago
+Variance only,2,island_Island IS7: The Pivot Archipelago
+Variance only,2,island_Island IS8: The Pivot Archipelago
+Variance only,2,island_Island IS9: The Pivot Archipelago
+Variance only,2,island_Missing
+Variance only,2,customer_since_year_2015
+Variance only,2,customer_since_year_2016
+Variance only,2,customer_since_year_2017
+Variance only,2,customer_since_year_2018
+Variance only,2,customer_since_year_2019
+Variance only,2,customer_since_year_2020
+Variance only,2,Total a Pagar
+Variance only,2,Total Bruto
+Variance only,2,Total Liquido
+Variance only,2,Total Imp_
+Variance only,2,Total Portes
+Variance only,2,Total Desc_ Global
+Variance only,2,Total Desc_ Linha
+Variance only,2,Custo
+Variance only,2,N_ Detalhes
+Variance only,2,invoice_count_current_purchase
+Variance only,2,days_since_previous_purchase
+Variance only,2,customer_tenure_days
+Variance only,2,prior_purchase_count
+Variance only,2,prior_total_spend
+Variance only,2,prior_mean_purchase_value
+Variance only,2,prior_std_purchase_value
+Variance only,2,prior_min_purchase_value
+Variance only,2,prior_max_purchase_value
+Variance only,2,prior_mean_gap_days
+Variance only,2,prior_std_gap_days
+Variance only,2,purchase_count_30d
+Variance only,2,spend_30d
+Variance only,2,purchase_count_90d
+Variance only,2,spend_90d
+Variance only,2,purchase_count_180d
+Variance only,2,spend_180d
+Variance only,2,purchase_count_365d
+Variance only,2,spend_365d
+Variance only,2,random_noise
+Variance only,2,days_since_previous_purchase_invalid_negative_flag
+Variance only,2,prior_mean_gap_days_invalid_negative_flag
+Variance only,2,prior_mean_purchase_value_billion_flag
+Variance only,2,prior_mean_purchase_value_negative_financial_flag
+Variance only,2,spend_365d_billion_flag
+Variance only,2,spend_365d_negative_financial_flag
+Variance only,2,prior_mean_purchase_value_inconsistent_flag
+Variance only,2,prior_mean_purchase_value_reconstructed_flag
+Variance only,2,spend_365d_inconsistent_flag
+Variance only,2,spend_365d_reconstructed_flag
+Variance only,2,is_first_purchase
+Variance only,2,days_since_previous_purchase_structural_missing
+Variance only,2,prior_mean_purchase_value_structural_missing
+Variance only,2,prior_min_purchase_value_structural_missing
+Variance only,2,prior_max_purchase_value_structural_missing
+Variance only,2,prior_std_purchase_value_structural_missing
+Variance only,2,prior_mean_gap_days_structural_missing
+Variance only,2,prior_std_gap_days_structural_missing
+Variance only,2,spend_365d_no_purchases_flag
+Variance only,2,days_since_previous_purchase_missing_unavailable
+Variance only,2,prior_mean_gap_days_missing_unavailable
+Variance only,2,spend_365d_missing_unavailable
+Variance only,2,purchase_rhythm_ratio
+Variance only,2,recent_annual_share
+ANOVA,2,payment_type_Maybe Tomorrow Payment 7
+ANOVA,2,payment_type_Maybe Tomorrow Payment 9
+ANOVA,2,salesperson_VLOOKUP Master 1
+ANOVA,2,salesperson_VLOOKUP Master 4
+ANOVA,2,transport_method_Maybe Tomorrow Delivery 11
+ANOVA,2,transport_method_Maybe Tomorrow Delivery 35
+ANOVA,2,transport_method_Maybe Tomorrow Delivery 39
+ANOVA,2,transport_method_Maybe Tomorrow Delivery 51
+ANOVA,2,transport_method_Maybe Tomorrow Delivery 68
+ANOVA,2,transport_method_Maybe Tomorrow Delivery 72
+ANOVA,2,transport_method_Maybe Tomorrow Delivery 73
+ANOVA,2,commercial_region_Region RG17: We Will See Later
+ANOVA,2,commercial_region_Region RG23: We Will See Later
+ANOVA,2,commercial_region_Region RG24: We Will See Later
+ANOVA,2,island_Island IS1: The Pivot Archipelago
+ANOVA,2,island_Island IS2: The Pivot Archipelago
+ANOVA,2,island_Missing
+ANOVA,2,customer_since_year_2017
+ANOVA,2,customer_since_year_2018
+ANOVA,2,customer_since_year_2019
+ANOVA,2,Total a Pagar
+ANOVA,2,Total Bruto
+ANOVA,2,Total Liquido
+ANOVA,2,Total Imp_
+ANOVA,2,Total Desc_ Linha
+ANOVA,2,days_since_previous_purchase
+ANOVA,2,customer_tenure_days
+ANOVA,2,prior_purchase_count
+ANOVA,2,prior_total_spend
+ANOVA,2,prior_mean_purchase_value
+ANOVA,2,prior_std_purchase_value
+ANOVA,2,prior_max_purchase_value
+ANOVA,2,prior_mean_gap_days
+ANOVA,2,purchase_count_30d
+ANOVA,2,spend_30d
+ANOVA,2,purchase_count_90d
+ANOVA,2,spend_90d
+ANOVA,2,purchase_count_180d
+ANOVA,2,spend_180d
+ANOVA,2,purchase_count_365d
+ANOVA,2,spend_365d
+ANOVA,2,is_first_purchase
+ANOVA,2,days_since_previous_purchase_structural_missing
+ANOVA,2,prior_mean_purchase_value_structural_missing
+ANOVA,2,prior_min_purchase_value_structural_missing
+ANOVA,2,prior_max_purchase_value_structural_missing
+ANOVA,2,prior_std_purchase_value_structural_missing
+ANOVA,2,prior_mean_gap_days_structural_missing
+ANOVA,2,prior_std_gap_days_structural_missing
+ANOVA,2,recent_annual_share
+Mutual Information,2,payment_type_Maybe Tomorrow Payment 7
+Mutual Information,2,payment_type_Maybe Tomorrow Payment 9
+Mutual Information,2,salesperson_VLOOKUP Master 1
+Mutual Information,2,salesperson_VLOOKUP Master 4
+Mutual Information,2,transport_method_Maybe Tomorrow Delivery 11
+Mutual Information,2,transport_method_Maybe Tomorrow Delivery 68
+Mutual Information,2,transport_method_Maybe Tomorrow Delivery 73
+Mutual Information,2,commercial_region_Region RG17: We Will See Later
+Mutual Information,2,commercial_region_Region RG23: We Will See Later
+Mutual Information,2,commercial_region_Region RG24: We Will See Later
+Mutual Information,2,island_Island IS2: The Pivot Archipelago
+Mutual Information,2,island_Missing
+Mutual Information,2,customer_since_year_2017
+Mutual Information,2,customer_since_year_2018
+Mutual Information,2,Total Bruto
+Mutual Information,2,Total Liquido
+Mutual Information,2,Total Imp_
+Mutual Information,2,Total Portes
+Mutual Information,2,Total Desc_ Linha
+Mutual Information,2,Custo
+Mutual Information,2,N_ Detalhes
+Mutual Information,2,invoice_count_current_purchase
+Mutual Information,2,days_since_previous_purchase
+Mutual Information,2,customer_tenure_days
+Mutual Information,2,prior_purchase_count
+Mutual Information,2,prior_total_spend
+Mutual Information,2,prior_mean_purchase_value
+Mutual Information,2,prior_std_purchase_value
+Mutual Information,2,prior_min_purchase_value
+Mutual Information,2,prior_max_purchase_value
+Mutual Information,2,prior_mean_gap_days
+Mutual Information,2,prior_std_gap_days
+Mutual Information,2,purchase_count_30d
+Mutual Information,2,spend_30d
+Mutual Information,2,purchase_count_90d
+Mutual Information,2,spend_90d
+Mutual Information,2,purchase_count_180d
+Mutual Information,2,spend_180d
+Mutual Information,2,purchase_count_365d
+Mutual Information,2,spend_365d
+Mutual Information,2,is_first_purchase
+Mutual Information,2,days_since_previous_purchase_structural_missing
+Mutual Information,2,prior_mean_purchase_value_structural_missing
+Mutual Information,2,prior_min_purchase_value_structural_missing
+Mutual Information,2,prior_max_purchase_value_structural_missing
+Mutual Information,2,prior_std_purchase_value_structural_missing
+Mutual Information,2,prior_mean_gap_days_structural_missing
+Mutual Information,2,prior_std_gap_days_structural_missing
+Mutual Information,2,purchase_rhythm_ratio
+Mutual Information,2,recent_annual_share
+RFE,2,payment_type_Maybe Tomorrow Payment 9
+RFE,2,salesperson_VLOOKUP Master 8
+RFE,2,transport_method_Maybe Tomorrow Delivery 11
+RFE,2,transport_method_Maybe Tomorrow Delivery 16
+RFE,2,transport_method_Maybe Tomorrow Delivery 18
+RFE,2,transport_method_Maybe Tomorrow Delivery 2
+RFE,2,transport_method_Maybe Tomorrow Delivery 22
+RFE,2,transport_method_Maybe Tomorrow Delivery 23
+RFE,2,transport_method_Maybe Tomorrow Delivery 24
+RFE,2,transport_method_Maybe Tomorrow Delivery 3
+RFE,2,transport_method_Maybe Tomorrow Delivery 31
+RFE,2,transport_method_Maybe Tomorrow Delivery 35
+RFE,2,transport_method_Maybe Tomorrow Delivery 39
+RFE,2,transport_method_Maybe Tomorrow Delivery 48
+RFE,2,transport_method_Maybe Tomorrow Delivery 50
+RFE,2,transport_method_Maybe Tomorrow Delivery 51
+RFE,2,transport_method_Maybe Tomorrow Delivery 62
+RFE,2,transport_method_Maybe Tomorrow Delivery 63
+RFE,2,transport_method_Maybe Tomorrow Delivery 64
+RFE,2,transport_method_Maybe Tomorrow Delivery 66
+RFE,2,transport_method_Maybe Tomorrow Delivery 67
+RFE,2,transport_method_Maybe Tomorrow Delivery 68
+RFE,2,transport_method_Maybe Tomorrow Delivery 7
+RFE,2,transport_method_Maybe Tomorrow Delivery 77
+RFE,2,transport_method_Maybe Tomorrow Delivery 80
+RFE,2,transport_method_Maybe Tomorrow Delivery 82
+RFE,2,transport_method_Maybe Tomorrow Delivery 83
+RFE,2,transport_method_Maybe Tomorrow Delivery 9
+RFE,2,country_or_region_Country CT6: Land of The Final Version
+RFE,2,country_or_region_Country CT7: Land of The Final Version
+RFE,2,commercial_region_Region RG16: We Will See Later
+RFE,2,commercial_region_Region RG19: We Will See Later
+RFE,2,commercial_region_Region RG24: We Will See Later
+RFE,2,commercial_region_Region RG27: We Will See Later
+RFE,2,commercial_region_Region RG34: We Will See Later
+RFE,2,commercial_region_Region RG36: We Will See Later
+RFE,2,commercial_region_Region RG9: We Will See Later
+RFE,2,island_Island IS2: The Pivot Archipelago
+RFE,2,customer_since_year_2018
+RFE,2,customer_since_year_2020
+RFE,2,Total Liquido
+RFE,2,customer_tenure_days
+RFE,2,prior_purchase_count
+RFE,2,purchase_count_90d
+RFE,2,purchase_count_365d
+RFE,2,days_since_previous_purchase_invalid_negative_flag
+RFE,2,prior_mean_gap_days_invalid_negative_flag
+RFE,2,spend_365d_billion_flag
+RFE,2,spend_365d_inconsistent_flag
+RFE,2,prior_mean_gap_days_missing_unavailable
+L1,2,salesperson_VLOOKUP Master 4
+L1,2,transport_method_Maybe Tomorrow Delivery 53
+L1,2,transport_method_Maybe Tomorrow Delivery 68
+L1,2,transport_method_Maybe Tomorrow Delivery 72
+L1,2,document_series_Ctrl Z Series 1
+L1,2,commercial_region_Region RG17: We Will See Later
+L1,2,island_Missing
+L1,2,customer_since_year_2015
+L1,2,customer_since_year_2018
+L1,2,Total Liquido
+L1,2,Total Imp_
+L1,2,Total Portes
+L1,2,Total Desc_ Global
+L1,2,Total Desc_ Linha
+L1,2,N_ Detalhes
+L1,2,customer_tenure_days
+L1,2,prior_purchase_count
+L1,2,prior_total_spend
+L1,2,prior_mean_purchase_value
+L1,2,prior_max_purchase_value
+L1,2,prior_mean_gap_days
+L1,2,prior_std_gap_days
+L1,2,purchase_count_30d
+L1,2,spend_30d
+L1,2,purchase_count_90d
+L1,2,purchase_count_365d
+L1,2,spend_365d
+L1,2,random_noise
+L1,2,is_first_purchase
+L1,2,days_since_previous_purchase_structural_missing
+L1,2,prior_mean_purchase_value_structural_missing
+L1,2,prior_min_purchase_value_structural_missing
+L1,2,prior_max_purchase_value_structural_missing
+L1,2,purchase_rhythm_ratio
+L1,2,recent_annual_share
+Tree importance,2,payment_type_Maybe Tomorrow Payment 12
+Tree importance,2,payment_type_Maybe Tomorrow Payment 7
+Tree importance,2,payment_type_Maybe Tomorrow Payment 9
+Tree importance,2,salesperson_VLOOKUP Master 1
+Tree importance,2,salesperson_VLOOKUP Master 2
+Tree importance,2,salesperson_VLOOKUP Master 4
+Tree importance,2,transport_method_Maybe Tomorrow Delivery 11
+Tree importance,2,transport_method_Maybe Tomorrow Delivery 72
+Tree importance,2,document_series_Ctrl Z Series 1
+Tree importance,2,document_series_Ctrl Z Series 3
+Tree importance,2,commercial_region_Region RG17: We Will See Later
+Tree importance,2,commercial_region_Region RG19: We Will See Later
+Tree importance,2,commercial_region_Region RG23: We Will See Later
+Tree importance,2,island_Missing
+Tree importance,2,customer_since_year_2015
+Tree importance,2,customer_since_year_2017
+Tree importance,2,customer_since_year_2018
+Tree importance,2,Total a Pagar
+Tree importance,2,Total Bruto
+Tree importance,2,Total Liquido
+Tree importance,2,Total Imp_
+Tree importance,2,Total Portes
+Tree importance,2,Total Desc_ Linha
+Tree importance,2,Custo
+Tree importance,2,N_ Detalhes
+Tree importance,2,days_since_previous_purchase
+Tree importance,2,customer_tenure_days
+Tree importance,2,prior_purchase_count
+Tree importance,2,prior_total_spend
+Tree importance,2,prior_mean_purchase_value
+Tree importance,2,prior_std_purchase_value
+Tree importance,2,prior_min_purchase_value
+Tree importance,2,prior_max_purchase_value
+Tree importance,2,prior_mean_gap_days
+Tree importance,2,prior_std_gap_days
+Tree importance,2,purchase_count_30d
+Tree importance,2,spend_30d
+Tree importance,2,purchase_count_90d
+Tree importance,2,spend_90d
+Tree importance,2,purchase_count_180d
+Tree importance,2,spend_180d
+Tree importance,2,purchase_count_365d
+Tree importance,2,spend_365d
+Tree importance,2,random_noise
+Tree importance,2,is_first_purchase
+Tree importance,2,prior_std_purchase_value_structural_missing
+Tree importance,2,prior_mean_gap_days_structural_missing
+Tree importance,2,prior_std_gap_days_structural_missing
+Tree importance,2,purchase_rhythm_ratio
+Tree importance,2,recent_annual_share
+Variance only,3,payment_type_Maybe Tomorrow Payment 10
+Variance only,3,payment_type_Maybe Tomorrow Payment 12
+Variance only,3,payment_type_Maybe Tomorrow Payment 7
+Variance only,3,payment_type_Maybe Tomorrow Payment 8
+Variance only,3,payment_type_Maybe Tomorrow Payment 9
+Variance only,3,payment_type_Missing
+Variance only,3,salesperson_Missing
+Variance only,3,salesperson_VLOOKUP Master 1
+Variance only,3,salesperson_VLOOKUP Master 2
+Variance only,3,salesperson_VLOOKUP Master 3
+Variance only,3,salesperson_VLOOKUP Master 4
+Variance only,3,salesperson_VLOOKUP Master 5
+Variance only,3,salesperson_VLOOKUP Master 6
+Variance only,3,salesperson_VLOOKUP Master 7
+Variance only,3,salesperson_VLOOKUP Master 8
+Variance only,3,commercial_zone_Decorative Dashboard Zone 2
+Variance only,3,commercial_zone_Decorative Dashboard Zone 3
+Variance only,3,commercial_zone_Decorative Dashboard Zone 4
+Variance only,3,commercial_zone_Decorative Dashboard Zone 6
+Variance only,3,commercial_zone_Decorative Dashboard Zone 7
+Variance only,3,transport_method_Maybe Tomorrow Delivery 1
+Variance only,3,transport_method_Maybe Tomorrow Delivery 10
+Variance only,3,transport_method_Maybe Tomorrow Delivery 11
+Variance only,3,transport_method_Maybe Tomorrow Delivery 12
+Variance only,3,transport_method_Maybe Tomorrow Delivery 13
+Variance only,3,transport_method_Maybe Tomorrow Delivery 14
+Variance only,3,transport_method_Maybe Tomorrow Delivery 15
+Variance only,3,transport_method_Maybe Tomorrow Delivery 16
+Variance only,3,transport_method_Maybe Tomorrow Delivery 17
+Variance only,3,transport_method_Maybe Tomorrow Delivery 18
+Variance only,3,transport_method_Maybe Tomorrow Delivery 19
+Variance only,3,transport_method_Maybe Tomorrow Delivery 2
+Variance only,3,transport_method_Maybe Tomorrow Delivery 20
+Variance only,3,transport_method_Maybe Tomorrow Delivery 21
+Variance only,3,transport_method_Maybe Tomorrow Delivery 22
+Variance only,3,transport_method_Maybe Tomorrow Delivery 23
+Variance only,3,transport_method_Maybe Tomorrow Delivery 24
+Variance only,3,transport_method_Maybe Tomorrow Delivery 27
+Variance only,3,transport_method_Maybe Tomorrow Delivery 28
+Variance only,3,transport_method_Maybe Tomorrow Delivery 29
+Variance only,3,transport_method_Maybe Tomorrow Delivery 3
+Variance only,3,transport_method_Maybe Tomorrow Delivery 30
+Variance only,3,transport_method_Maybe Tomorrow Delivery 31
+Variance only,3,transport_method_Maybe Tomorrow Delivery 32
+Variance only,3,transport_method_Maybe Tomorrow Delivery 33
+Variance only,3,transport_method_Maybe Tomorrow Delivery 34
+Variance only,3,transport_method_Maybe Tomorrow Delivery 35
+Variance only,3,transport_method_Maybe Tomorrow Delivery 36
+Variance only,3,transport_method_Maybe Tomorrow Delivery 38
+Variance only,3,transport_method_Maybe Tomorrow Delivery 39
+Variance only,3,transport_method_Maybe Tomorrow Delivery 40
+Variance only,3,transport_method_Maybe Tomorrow Delivery 41
+Variance only,3,transport_method_Maybe Tomorrow Delivery 42
+Variance only,3,transport_method_Maybe Tomorrow Delivery 44
+Variance only,3,transport_method_Maybe Tomorrow Delivery 45
+Variance only,3,transport_method_Maybe Tomorrow Delivery 46
+Variance only,3,transport_method_Maybe Tomorrow Delivery 47
+Variance only,3,transport_method_Maybe Tomorrow Delivery 48
+Variance only,3,transport_method_Maybe Tomorrow Delivery 49
+Variance only,3,transport_method_Maybe Tomorrow Delivery 50
+Variance only,3,transport_method_Maybe Tomorrow Delivery 51
+Variance only,3,transport_method_Maybe Tomorrow Delivery 52
+Variance only,3,transport_method_Maybe Tomorrow Delivery 53
+Variance only,3,transport_method_Maybe Tomorrow Delivery 55
+Variance only,3,transport_method_Maybe Tomorrow Delivery 56
+Variance only,3,transport_method_Maybe Tomorrow Delivery 57
+Variance only,3,transport_method_Maybe Tomorrow Delivery 58
+Variance only,3,transport_method_Maybe Tomorrow Delivery 59
+Variance only,3,transport_method_Maybe Tomorrow Delivery 6
+Variance only,3,transport_method_Maybe Tomorrow Delivery 60
+Variance only,3,transport_method_Maybe Tomorrow Delivery 61
+Variance only,3,transport_method_Maybe Tomorrow Delivery 62
+Variance only,3,transport_method_Maybe Tomorrow Delivery 63
+Variance only,3,transport_method_Maybe Tomorrow Delivery 64
+Variance only,3,transport_method_Maybe Tomorrow Delivery 66
+Variance only,3,transport_method_Maybe Tomorrow Delivery 67
+Variance only,3,transport_method_Maybe Tomorrow Delivery 68
+Variance only,3,transport_method_Maybe Tomorrow Delivery 69
+Variance only,3,transport_method_Maybe Tomorrow Delivery 7
+Variance only,3,transport_method_Maybe Tomorrow Delivery 71
+Variance only,3,transport_method_Maybe Tomorrow Delivery 72
+Variance only,3,transport_method_Maybe Tomorrow Delivery 73
+Variance only,3,transport_method_Maybe Tomorrow Delivery 74
+Variance only,3,transport_method_Maybe Tomorrow Delivery 76
+Variance only,3,transport_method_Maybe Tomorrow Delivery 77
+Variance only,3,transport_method_Maybe Tomorrow Delivery 78
+Variance only,3,transport_method_Maybe Tomorrow Delivery 79
+Variance only,3,transport_method_Maybe Tomorrow Delivery 80
+Variance only,3,transport_method_Maybe Tomorrow Delivery 82
+Variance only,3,transport_method_Maybe Tomorrow Delivery 83
+Variance only,3,transport_method_Maybe Tomorrow Delivery 9
+Variance only,3,transport_method_Missing
+Variance only,3,warehouse_Final Excel Warehouse 1
+Variance only,3,warehouse_Final Excel Warehouse 3
+Variance only,3,warehouse_Missing
+Variance only,3,document_series_Ctrl Z Series 1
+Variance only,3,document_series_Ctrl Z Series 2
+Variance only,3,document_series_Ctrl Z Series 3
+Variance only,3,country_or_region_Country CT10: Land of The Final Version
+Variance only,3,country_or_region_Country CT4: Land of The Final Version
+Variance only,3,country_or_region_Country CT5: Land of The Final Version
+Variance only,3,country_or_region_Country CT6: Land of The Final Version
+Variance only,3,country_or_region_Country CT7: Land of The Final Version
+Variance only,3,country_or_region_Country CT9: Land of The Final Version
+Variance only,3,commercial_region_Missing
+Variance only,3,commercial_region_Region RG11: We Will See Later
+Variance only,3,commercial_region_Region RG12: We Will See Later
+Variance only,3,commercial_region_Region RG15: We Will See Later
+Variance only,3,commercial_region_Region RG16: We Will See Later
+Variance only,3,commercial_region_Region RG17: We Will See Later
+Variance only,3,commercial_region_Region RG18: We Will See Later
+Variance only,3,commercial_region_Region RG19: We Will See Later
+Variance only,3,commercial_region_Region RG20: We Will See Later
+Variance only,3,commercial_region_Region RG21: We Will See Later
+Variance only,3,commercial_region_Region RG22: We Will See Later
+Variance only,3,commercial_region_Region RG23: We Will See Later
+Variance only,3,commercial_region_Region RG24: We Will See Later
+Variance only,3,commercial_region_Region RG25: We Will See Later
+Variance only,3,commercial_region_Region RG26: We Will See Later
+Variance only,3,commercial_region_Region RG27: We Will See Later
+Variance only,3,commercial_region_Region RG28: We Will See Later
+Variance only,3,commercial_region_Region RG29: We Will See Later
+Variance only,3,commercial_region_Region RG30: We Will See Later
+Variance only,3,commercial_region_Region RG31: We Will See Later
+Variance only,3,commercial_region_Region RG32: We Will See Later
+Variance only,3,commercial_region_Region RG33: We Will See Later
+Variance only,3,commercial_region_Region RG34: We Will See Later
+Variance only,3,commercial_region_Region RG35: We Will See Later
+Variance only,3,commercial_region_Region RG36: We Will See Later
+Variance only,3,commercial_region_Region RG3: We Will See Later
+Variance only,3,commercial_region_Region RG5: We Will See Later
+Variance only,3,commercial_region_Region RG6: We Will See Later
+Variance only,3,commercial_region_Region RG9: We Will See Later
+Variance only,3,island_Island IS10: The Pivot Archipelago
+Variance only,3,island_Island IS1: The Pivot Archipelago
+Variance only,3,island_Island IS2: The Pivot Archipelago
+Variance only,3,island_Island IS3: The Pivot Archipelago
+Variance only,3,island_Island IS4: The Pivot Archipelago
+Variance only,3,island_Island IS5: The Pivot Archipelago
+Variance only,3,island_Island IS6: The Pivot Archipelago
+Variance only,3,island_Island IS7: The Pivot Archipelago
+Variance only,3,island_Island IS8: The Pivot Archipelago
+Variance only,3,island_Island IS9: The Pivot Archipelago
+Variance only,3,island_Missing
+Variance only,3,customer_since_year_2015
+Variance only,3,customer_since_year_2016
+Variance only,3,customer_since_year_2017
+Variance only,3,customer_since_year_2018
+Variance only,3,customer_since_year_2019
+Variance only,3,customer_since_year_2020
+Variance only,3,customer_since_year_2021
+Variance only,3,Total a Pagar
+Variance only,3,Total Bruto
+Variance only,3,Total Liquido
+Variance only,3,Total Imp_
+Variance only,3,Total Portes
+Variance only,3,Total Desc_ Global
+Variance only,3,Total Desc_ Linha
+Variance only,3,Custo
+Variance only,3,N_ Detalhes
+Variance only,3,invoice_count_current_purchase
+Variance only,3,days_since_previous_purchase
+Variance only,3,customer_tenure_days
+Variance only,3,prior_purchase_count
+Variance only,3,prior_total_spend
+Variance only,3,prior_mean_purchase_value
+Variance only,3,prior_std_purchase_value
+Variance only,3,prior_min_purchase_value
+Variance only,3,prior_max_purchase_value
+Variance only,3,prior_mean_gap_days
+Variance only,3,prior_std_gap_days
+Variance only,3,purchase_count_30d
+Variance only,3,spend_30d
+Variance only,3,purchase_count_90d
+Variance only,3,spend_90d
+Variance only,3,purchase_count_180d
+Variance only,3,spend_180d
+Variance only,3,purchase_count_365d
+Variance only,3,spend_365d
+Variance only,3,random_noise
+Variance only,3,days_since_previous_purchase_invalid_negative_flag
+Variance only,3,prior_mean_gap_days_invalid_negative_flag
+Variance only,3,prior_mean_purchase_value_billion_flag
+Variance only,3,prior_mean_purchase_value_negative_financial_flag
+Variance only,3,spend_365d_billion_flag
+Variance only,3,spend_365d_negative_financial_flag
+Variance only,3,prior_mean_purchase_value_inconsistent_flag
+Variance only,3,prior_mean_purchase_value_reconstructed_flag
+Variance only,3,spend_365d_inconsistent_flag
+Variance only,3,spend_365d_reconstructed_flag
+Variance only,3,is_first_purchase
+Variance only,3,days_since_previous_purchase_structural_missing
+Variance only,3,prior_mean_purchase_value_structural_missing
+Variance only,3,prior_min_purchase_value_structural_missing
+Variance only,3,prior_max_purchase_value_structural_missing
+Variance only,3,prior_std_purchase_value_structural_missing
+Variance only,3,prior_mean_gap_days_structural_missing
+Variance only,3,prior_std_gap_days_structural_missing
+Variance only,3,spend_365d_no_purchases_flag
+Variance only,3,days_since_previous_purchase_missing_unavailable
+Variance only,3,prior_mean_gap_days_missing_unavailable
+Variance only,3,spend_365d_missing_unavailable
+Variance only,3,purchase_rhythm_ratio
+Variance only,3,recent_annual_share
+ANOVA,3,payment_type_Maybe Tomorrow Payment 7
+ANOVA,3,payment_type_Maybe Tomorrow Payment 9
+ANOVA,3,salesperson_VLOOKUP Master 1
+ANOVA,3,salesperson_VLOOKUP Master 4
+ANOVA,3,salesperson_VLOOKUP Master 6
+ANOVA,3,transport_method_Maybe Tomorrow Delivery 11
+ANOVA,3,transport_method_Maybe Tomorrow Delivery 68
+ANOVA,3,transport_method_Maybe Tomorrow Delivery 73
+ANOVA,3,commercial_region_Region RG17: We Will See Later
+ANOVA,3,commercial_region_Region RG23: We Will See Later
+ANOVA,3,commercial_region_Region RG24: We Will See Later
+ANOVA,3,commercial_region_Region RG28: We Will See Later
+ANOVA,3,island_Island IS1: The Pivot Archipelago
+ANOVA,3,island_Island IS2: The Pivot Archipelago
+ANOVA,3,island_Missing
+ANOVA,3,customer_since_year_2017
+ANOVA,3,customer_since_year_2018
+ANOVA,3,customer_since_year_2019
+ANOVA,3,customer_since_year_2021
+ANOVA,3,Total a Pagar
+ANOVA,3,Total Bruto
+ANOVA,3,Total Liquido
+ANOVA,3,Total Imp_
+ANOVA,3,Total Desc_ Linha
+ANOVA,3,days_since_previous_purchase
+ANOVA,3,customer_tenure_days
+ANOVA,3,prior_purchase_count
+ANOVA,3,prior_total_spend
+ANOVA,3,prior_mean_purchase_value
+ANOVA,3,prior_std_purchase_value
+ANOVA,3,prior_max_purchase_value
+ANOVA,3,prior_mean_gap_days
+ANOVA,3,prior_std_gap_days
+ANOVA,3,purchase_count_30d
+ANOVA,3,spend_30d
+ANOVA,3,purchase_count_90d
+ANOVA,3,spend_90d
+ANOVA,3,purchase_count_180d
+ANOVA,3,spend_180d
+ANOVA,3,purchase_count_365d
+ANOVA,3,spend_365d
+ANOVA,3,is_first_purchase
+ANOVA,3,days_since_previous_purchase_structural_missing
+ANOVA,3,prior_mean_purchase_value_structural_missing
+ANOVA,3,prior_min_purchase_value_structural_missing
+ANOVA,3,prior_max_purchase_value_structural_missing
+ANOVA,3,prior_std_purchase_value_structural_missing
+ANOVA,3,prior_mean_gap_days_structural_missing
+ANOVA,3,prior_std_gap_days_structural_missing
+ANOVA,3,recent_annual_share
+Mutual Information,3,payment_type_Maybe Tomorrow Payment 7
+Mutual Information,3,payment_type_Maybe Tomorrow Payment 9
+Mutual Information,3,salesperson_VLOOKUP Master 1
+Mutual Information,3,salesperson_VLOOKUP Master 4
+Mutual Information,3,transport_method_Maybe Tomorrow Delivery 11
+Mutual Information,3,transport_method_Maybe Tomorrow Delivery 68
+Mutual Information,3,commercial_region_Region RG17: We Will See Later
+Mutual Information,3,commercial_region_Region RG23: We Will See Later
+Mutual Information,3,commercial_region_Region RG24: We Will See Later
+Mutual Information,3,island_Missing
+Mutual Information,3,customer_since_year_2017
+Mutual Information,3,customer_since_year_2018
+Mutual Information,3,customer_since_year_2021
+Mutual Information,3,Total a Pagar
+Mutual Information,3,Total Bruto
+Mutual Information,3,Total Liquido
+Mutual Information,3,Total Imp_
+Mutual Information,3,Total Desc_ Global
+Mutual Information,3,Total Desc_ Linha
+Mutual Information,3,Custo
+Mutual Information,3,N_ Detalhes
+Mutual Information,3,invoice_count_current_purchase
+Mutual Information,3,days_since_previous_purchase
+Mutual Information,3,customer_tenure_days
+Mutual Information,3,prior_purchase_count
+Mutual Information,3,prior_total_spend
+Mutual Information,3,prior_mean_purchase_value
+Mutual Information,3,prior_std_purchase_value
+Mutual Information,3,prior_min_purchase_value
+Mutual Information,3,prior_max_purchase_value
+Mutual Information,3,prior_mean_gap_days
+Mutual Information,3,prior_std_gap_days
+Mutual Information,3,purchase_count_30d
+Mutual Information,3,spend_30d
+Mutual Information,3,purchase_count_90d
+Mutual Information,3,spend_90d
+Mutual Information,3,purchase_count_180d
+Mutual Information,3,spend_180d
+Mutual Information,3,purchase_count_365d
+Mutual Information,3,spend_365d
+Mutual Information,3,is_first_purchase
+Mutual Information,3,days_since_previous_purchase_structural_missing
+Mutual Information,3,prior_mean_purchase_value_structural_missing
+Mutual Information,3,prior_min_purchase_value_structural_missing
+Mutual Information,3,prior_max_purchase_value_structural_missing
+Mutual Information,3,prior_std_purchase_value_structural_missing
+Mutual Information,3,prior_mean_gap_days_structural_missing
+Mutual Information,3,prior_std_gap_days_structural_missing
+Mutual Information,3,purchase_rhythm_ratio
+Mutual Information,3,recent_annual_share
+RFE,3,payment_type_Maybe Tomorrow Payment 9
+RFE,3,salesperson_VLOOKUP Master 3
+RFE,3,salesperson_VLOOKUP Master 6
+RFE,3,salesperson_VLOOKUP Master 8
+RFE,3,transport_method_Maybe Tomorrow Delivery 11
+RFE,3,transport_method_Maybe Tomorrow Delivery 16
+RFE,3,transport_method_Maybe Tomorrow Delivery 17
+RFE,3,transport_method_Maybe Tomorrow Delivery 18
+RFE,3,transport_method_Maybe Tomorrow Delivery 2
+RFE,3,transport_method_Maybe Tomorrow Delivery 20
+RFE,3,transport_method_Maybe Tomorrow Delivery 21
+RFE,3,transport_method_Maybe Tomorrow Delivery 22
+RFE,3,transport_method_Maybe Tomorrow Delivery 23
+RFE,3,transport_method_Maybe Tomorrow Delivery 24
+RFE,3,transport_method_Maybe Tomorrow Delivery 31
+RFE,3,transport_method_Maybe Tomorrow Delivery 34
+RFE,3,transport_method_Maybe Tomorrow Delivery 35
+RFE,3,transport_method_Maybe Tomorrow Delivery 38
+RFE,3,transport_method_Maybe Tomorrow Delivery 48
+RFE,3,transport_method_Maybe Tomorrow Delivery 50
+RFE,3,transport_method_Maybe Tomorrow Delivery 51
+RFE,3,transport_method_Maybe Tomorrow Delivery 56
+RFE,3,transport_method_Maybe Tomorrow Delivery 63
+RFE,3,transport_method_Maybe Tomorrow Delivery 64
+RFE,3,transport_method_Maybe Tomorrow Delivery 67
+RFE,3,transport_method_Maybe Tomorrow Delivery 68
+RFE,3,transport_method_Maybe Tomorrow Delivery 69
+RFE,3,transport_method_Maybe Tomorrow Delivery 7
+RFE,3,transport_method_Maybe Tomorrow Delivery 79
+RFE,3,transport_method_Maybe Tomorrow Delivery 82
+RFE,3,transport_method_Maybe Tomorrow Delivery 9
+RFE,3,document_series_Ctrl Z Series 2
+RFE,3,country_or_region_Country CT5: Land of The Final Version
+RFE,3,country_or_region_Country CT6: Land of The Final Version
+RFE,3,commercial_region_Region RG19: We Will See Later
+RFE,3,commercial_region_Region RG24: We Will See Later
+RFE,3,commercial_region_Region RG34: We Will See Later
+RFE,3,commercial_region_Region RG35: We Will See Later
+RFE,3,commercial_region_Region RG36: We Will See Later
+RFE,3,commercial_region_Region RG9: We Will See Later
+RFE,3,customer_since_year_2015
+RFE,3,customer_since_year_2021
+RFE,3,customer_tenure_days
+RFE,3,prior_purchase_count
+RFE,3,purchase_count_90d
+RFE,3,purchase_count_365d
+RFE,3,days_since_previous_purchase_invalid_negative_flag
+RFE,3,prior_mean_gap_days_invalid_negative_flag
+RFE,3,spend_365d_negative_financial_flag
+RFE,3,spend_365d_inconsistent_flag
+L1,3,salesperson_VLOOKUP Master 4
+L1,3,transport_method_Maybe Tomorrow Delivery 53
+L1,3,transport_method_Maybe Tomorrow Delivery 68
+L1,3,transport_method_Maybe Tomorrow Delivery 72
+L1,3,warehouse_Final Excel Warehouse 1
+L1,3,document_series_Ctrl Z Series 1
+L1,3,commercial_region_Region RG17: We Will See Later
+L1,3,island_Island IS1: The Pivot Archipelago
+L1,3,island_Island IS7: The Pivot Archipelago
+L1,3,island_Missing
+L1,3,customer_since_year_2015
+L1,3,customer_since_year_2018
+L1,3,Total Liquido
+L1,3,Total Imp_
+L1,3,Total Portes
+L1,3,Total Desc_ Global
+L1,3,Total Desc_ Linha
+L1,3,Custo
+L1,3,N_ Detalhes
+L1,3,customer_tenure_days
+L1,3,prior_purchase_count
+L1,3,prior_mean_purchase_value
+L1,3,prior_max_purchase_value
+L1,3,prior_mean_gap_days
+L1,3,prior_std_gap_days
+L1,3,purchase_count_30d
+L1,3,spend_30d
+L1,3,purchase_count_90d
+L1,3,purchase_count_365d
+L1,3,spend_365d
+L1,3,random_noise
+L1,3,is_first_purchase
+L1,3,days_since_previous_purchase_structural_missing
+L1,3,prior_mean_purchase_value_structural_missing
+L1,3,prior_min_purchase_value_structural_missing
+L1,3,prior_max_purchase_value_structural_missing
+L1,3,prior_std_gap_days_structural_missing
+L1,3,purchase_rhythm_ratio
+L1,3,recent_annual_share
+Tree importance,3,payment_type_Maybe Tomorrow Payment 12
+Tree importance,3,payment_type_Maybe Tomorrow Payment 7
+Tree importance,3,payment_type_Maybe Tomorrow Payment 9
+Tree importance,3,salesperson_VLOOKUP Master 1
+Tree importance,3,salesperson_VLOOKUP Master 2
+Tree importance,3,salesperson_VLOOKUP Master 4
+Tree importance,3,transport_method_Maybe Tomorrow Delivery 11
+Tree importance,3,transport_method_Maybe Tomorrow Delivery 68
+Tree importance,3,transport_method_Maybe Tomorrow Delivery 72
+Tree importance,3,document_series_Ctrl Z Series 1
+Tree importance,3,document_series_Ctrl Z Series 3
+Tree importance,3,commercial_region_Region RG17: We Will See Later
+Tree importance,3,commercial_region_Region RG23: We Will See Later
+Tree importance,3,island_Island IS1: The Pivot Archipelago
+Tree importance,3,island_Missing
+Tree importance,3,customer_since_year_2015
+Tree importance,3,customer_since_year_2017
+Tree importance,3,customer_since_year_2018
+Tree importance,3,Total a Pagar
+Tree importance,3,Total Bruto
+Tree importance,3,Total Liquido
+Tree importance,3,Total Imp_
+Tree importance,3,Total Portes
+Tree importance,3,Total Desc_ Linha
+Tree importance,3,Custo
+Tree importance,3,N_ Detalhes
+Tree importance,3,days_since_previous_purchase
+Tree importance,3,customer_tenure_days
+Tree importance,3,prior_purchase_count
+Tree importance,3,prior_total_spend
+Tree importance,3,prior_mean_purchase_value
+Tree importance,3,prior_std_purchase_value
+Tree importance,3,prior_min_purchase_value
+Tree importance,3,prior_max_purchase_value
+Tree importance,3,prior_mean_gap_days
+Tree importance,3,prior_std_gap_days
+Tree importance,3,purchase_count_30d
+Tree importance,3,spend_30d
+Tree importance,3,purchase_count_90d
+Tree importance,3,spend_90d
+Tree importance,3,purchase_count_180d
+Tree importance,3,spend_180d
+Tree importance,3,purchase_count_365d
+Tree importance,3,spend_365d
+Tree importance,3,random_noise
+Tree importance,3,prior_std_purchase_value_structural_missing
+Tree importance,3,prior_mean_gap_days_structural_missing
+Tree importance,3,prior_std_gap_days_structural_missing
+Tree importance,3,purchase_rhythm_ratio
+Tree importance,3,recent_annual_share

@@ -1,0 +1,25 @@
+model,method,fold,fixed_f1_delta
+Gradient Boosting,Tree importance,1,-0.015135135135135092
+Gradient Boosting,Tree importance,2,-0.004284080142718194
+Gradient Boosting,Tree importance,3,-0.0010858740102053233
+Gradient Boosting,Variance only,1,-0.011737954568439402
+Gradient Boosting,Variance only,2,0.007860564923404145
+Gradient Boosting,Variance only,3,-0.0048518809580756495
+KNN,Tree importance,1,0.002777445691879765
+KNN,Tree importance,2,-0.002671159925838773
+KNN,Tree importance,3,0.004801920768307322
+KNN,Variance only,1,0.001154206843484662
+KNN,Variance only,2,0.0002882307619823665
+KNN,Variance only,3,0.0028024456068735937
+Logistic Regression,ANOVA,1,0.0
+Logistic Regression,ANOVA,2,0.0
+Logistic Regression,ANOVA,3,0.0
+Logistic Regression,L1,1,0.0
+Logistic Regression,L1,2,0.0006561147186147087
+Logistic Regression,L1,3,-0.0014185318195667485
+Random Forest,Tree importance,1,0.0031009651183458997
+Random Forest,Tree importance,2,-0.0006255864873319084
+Random Forest,Tree importance,3,-0.004914004914004955
+Random Forest,Variance only,1,-0.0030186168275139202
+Random Forest,Variance only,2,-0.0023952095808382756
+Random Forest,Variance only,3,0.00018222404446266438
