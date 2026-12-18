@@ -1,0 +1,14 @@
+{
+  "shortlist": [
+    "Random Forest",
+    "Logistic Regression",
+    "MLP",
+    "SVC"
+  ],
+  "selector_choice": {
+    "Random Forest": "none (all columns)",
+    "Logistic Regression": "none (all columns)",
+    "MLP": "SelectKBest(f_classif, k=40)",
+    "SVC": "none (all columns)"
+  }
+}
