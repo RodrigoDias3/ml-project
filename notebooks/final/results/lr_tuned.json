@@ -1,0 +1,23 @@
+{
+  "model": "Logistic Regression",
+  "params": {
+    "C": 0.01,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 2000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "selector": null,
+  "threshold": 0.5,
+  "cv_f1": 0.7497,
+  "holdout_f1": 0.7558
+}

@@ -1,0 +1,67 @@
+model,method,noise,params,anchor,candidate_id
+Logistic Regression,L1,included,"{""C"": 1.0, ""max_iter"": 1000, ""random_state"": 42}",True,T001
+Logistic Regression,L1,excluded,"{""C"": 0.01, ""max_iter"": 1000, ""random_state"": 42}",False,T002
+Logistic Regression,L1,excluded,"{""C"": 0.1, ""max_iter"": 1000, ""random_state"": 42}",False,T003
+Logistic Regression,L1,excluded,"{""C"": 1.0, ""max_iter"": 1000, ""random_state"": 42}",True,T004
+Logistic Regression,L1,excluded,"{""C"": 10.0, ""max_iter"": 1000, ""random_state"": 42}",False,T005
+Logistic Regression,ANOVA,included,"{""C"": 1.0, ""max_iter"": 1000, ""random_state"": 42}",True,T006
+Logistic Regression,ANOVA,excluded,"{""C"": 0.01, ""max_iter"": 1000, ""random_state"": 42}",False,T007
+Logistic Regression,ANOVA,excluded,"{""C"": 0.1, ""max_iter"": 1000, ""random_state"": 42}",False,T008
+Logistic Regression,ANOVA,excluded,"{""C"": 1.0, ""max_iter"": 1000, ""random_state"": 42}",True,T009
+Logistic Regression,ANOVA,excluded,"{""C"": 10.0, ""max_iter"": 1000, ""random_state"": 42}",False,T010
+KNN,Variance only,included,"{""n_neighbors"": 50, ""p"": 2, ""weights"": ""uniform""}",True,T011
+KNN,Variance only,excluded,"{""n_neighbors"": 15, ""p"": 1, ""weights"": ""uniform""}",False,T012
+KNN,Variance only,excluded,"{""n_neighbors"": 15, ""p"": 1, ""weights"": ""distance""}",False,T013
+KNN,Variance only,excluded,"{""n_neighbors"": 15, ""p"": 2, ""weights"": ""uniform""}",False,T014
+KNN,Variance only,excluded,"{""n_neighbors"": 15, ""p"": 2, ""weights"": ""distance""}",False,T015
+KNN,Variance only,excluded,"{""n_neighbors"": 50, ""p"": 1, ""weights"": ""uniform""}",False,T016
+KNN,Variance only,excluded,"{""n_neighbors"": 50, ""p"": 1, ""weights"": ""distance""}",False,T017
+KNN,Variance only,excluded,"{""n_neighbors"": 50, ""p"": 2, ""weights"": ""uniform""}",True,T018
+KNN,Variance only,excluded,"{""n_neighbors"": 50, ""p"": 2, ""weights"": ""distance""}",False,T019
+KNN,Variance only,excluded,"{""n_neighbors"": 75, ""p"": 1, ""weights"": ""uniform""}",False,T020
+KNN,Variance only,excluded,"{""n_neighbors"": 75, ""p"": 1, ""weights"": ""distance""}",False,T021
+KNN,Variance only,excluded,"{""n_neighbors"": 75, ""p"": 2, ""weights"": ""uniform""}",False,T022
+KNN,Variance only,excluded,"{""n_neighbors"": 75, ""p"": 2, ""weights"": ""distance""}",False,T023
+KNN,Tree importance,included,"{""n_neighbors"": 50, ""p"": 2, ""weights"": ""uniform""}",True,T024
+KNN,Tree importance,excluded,"{""n_neighbors"": 15, ""p"": 1, ""weights"": ""uniform""}",False,T025
+KNN,Tree importance,excluded,"{""n_neighbors"": 15, ""p"": 1, ""weights"": ""distance""}",False,T026
+KNN,Tree importance,excluded,"{""n_neighbors"": 15, ""p"": 2, ""weights"": ""uniform""}",False,T027
+KNN,Tree importance,excluded,"{""n_neighbors"": 15, ""p"": 2, ""weights"": ""distance""}",False,T028
+KNN,Tree importance,excluded,"{""n_neighbors"": 50, ""p"": 1, ""weights"": ""uniform""}",False,T029
+KNN,Tree importance,excluded,"{""n_neighbors"": 50, ""p"": 1, ""weights"": ""distance""}",False,T030
+KNN,Tree importance,excluded,"{""n_neighbors"": 50, ""p"": 2, ""weights"": ""uniform""}",True,T031
+KNN,Tree importance,excluded,"{""n_neighbors"": 50, ""p"": 2, ""weights"": ""distance""}",False,T032
+KNN,Tree importance,excluded,"{""n_neighbors"": 75, ""p"": 1, ""weights"": ""uniform""}",False,T033
+KNN,Tree importance,excluded,"{""n_neighbors"": 75, ""p"": 1, ""weights"": ""distance""}",False,T034
+KNN,Tree importance,excluded,"{""n_neighbors"": 75, ""p"": 2, ""weights"": ""uniform""}",False,T035
+KNN,Tree importance,excluded,"{""n_neighbors"": 75, ""p"": 2, ""weights"": ""distance""}",False,T036
+Random Forest,Variance only,included,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",True,T037
+Random Forest,Variance only,excluded,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T038
+Random Forest,Variance only,excluded,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",True,T039
+Random Forest,Variance only,excluded,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 20, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T040
+Random Forest,Variance only,excluded,"{""max_depth"": null, ""max_features"": 0.3, ""min_samples_leaf"": 5, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T041
+Random Forest,Variance only,excluded,"{""max_depth"": null, ""max_features"": 0.3, ""min_samples_leaf"": 10, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T042
+Random Forest,Variance only,excluded,"{""max_depth"": null, ""max_features"": 0.3, ""min_samples_leaf"": 20, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T043
+Random Forest,Variance only,excluded,"{""max_depth"": 8, ""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T044
+Random Forest,Tree importance,included,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",True,T045
+Random Forest,Tree importance,excluded,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T046
+Random Forest,Tree importance,excluded,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",True,T047
+Random Forest,Tree importance,excluded,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 20, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T048
+Random Forest,Tree importance,excluded,"{""max_depth"": null, ""max_features"": 0.3, ""min_samples_leaf"": 5, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T049
+Random Forest,Tree importance,excluded,"{""max_depth"": null, ""max_features"": 0.3, ""min_samples_leaf"": 10, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T050
+Random Forest,Tree importance,excluded,"{""max_depth"": null, ""max_features"": 0.3, ""min_samples_leaf"": 20, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T051
+Random Forest,Tree importance,excluded,"{""max_depth"": 8, ""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 500, ""n_jobs"": 2, ""random_state"": 42}",False,T052
+Gradient Boosting,Tree importance,included,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100, ""random_state"": 42}",True,T053
+Gradient Boosting,Tree importance,excluded,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 100, ""random_state"": 42}",False,T054
+Gradient Boosting,Tree importance,excluded,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 200, ""random_state"": 42}",False,T055
+Gradient Boosting,Tree importance,excluded,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 200, ""random_state"": 42}",False,T056
+Gradient Boosting,Tree importance,excluded,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100, ""random_state"": 42}",True,T057
+Gradient Boosting,Tree importance,excluded,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 200, ""random_state"": 42}",False,T058
+Gradient Boosting,Tree importance,excluded,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 200, ""random_state"": 42}",False,T059
+Gradient Boosting,Variance only,included,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100, ""random_state"": 42}",True,T060
+Gradient Boosting,Variance only,excluded,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 100, ""random_state"": 42}",False,T061
+Gradient Boosting,Variance only,excluded,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 200, ""random_state"": 42}",False,T062
+Gradient Boosting,Variance only,excluded,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 200, ""random_state"": 42}",False,T063
+Gradient Boosting,Variance only,excluded,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100, ""random_state"": 42}",True,T064
+Gradient Boosting,Variance only,excluded,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 200, ""random_state"": 42}",False,T065
+Gradient Boosting,Variance only,excluded,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 200, ""random_state"": 42}",False,T066

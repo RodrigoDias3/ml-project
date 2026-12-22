@@ -1,0 +1,25 @@
+{
+  "train_rows": 6534,
+  "test_rows": 986,
+  "train_customers": 610,
+  "test_customers": 206,
+  "test_rows_known_customer": 0.9452,
+  "positive_rate": 0.5592,
+  "always_one_f1_train": 0.7173,
+  "empty_rows_dropped": 65,
+  "first_purchases_train": 603,
+  "negative_gaps": 32,
+  "placeholder_1e9": 31,
+  "negative_money_history": 31,
+  "missing_gap_returning_customers": 193,
+  "train_dates": [
+    "2015-07-11",
+    "2025-02-15"
+  ],
+  "test_dates": [
+    "2025-05-24",
+    "2026-10-06"
+  ],
+  "rows_after_cleaning": 6469,
+  "model_inputs": 105
+}

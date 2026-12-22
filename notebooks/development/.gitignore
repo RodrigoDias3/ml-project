@@ -1,0 +1,4 @@
+__pycache__/
+data/processed/
+.ipynb_checkpoints/
+results/*/oof_predictions.csv
